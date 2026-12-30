@@ -8,6 +8,19 @@ I built it because choosing a trip usually means jumping between a maps app, Ube
 
 On your phone the app shows the name **Legwise**.
 
+### What it can do
+
+* 🚇 **Compare everything at once.** Subway, bus, train, walking, ride share and mixes of ride plus transit, side by side.
+* ⚖️ **Get the trade off in plain words**, like "Ride saves 25 min for about $15 more."
+* 💬 **Just ask it.** Chat in English, Bangla or Bangla typed in English letters, then keep asking follow up questions.
+* 🟢 **Know what is live.** Departures are marked live or scheduled, and you can check the next one if you miss yours.
+* ♿ **Avoid surprises.** Service alerts and broken elevators show up before you leave.
+* 🎟️ **Track your free rides.** A counter shows how close you are to the weekly OMNY fare cap.
+* 🌱 **See your CO2** for your trips, with the math explained inside the app.
+* 🔀 **Sort your way** by time, price, CO2, fewest transfers or least walking.
+* ⭐ **Skip the typing.** Search suggestions as you type, plus saved Home and Work.
+* 🚕 **Book in one tap** by jumping straight into Uber or Lyft.
+
 | Every option side by side | The trade off in one sentence | One trip, step by step |
 | --- | --- | --- |
 | <img src="ios/screenshots/results-light.png" width="240" alt="List of ride options with price, time and CO2"> | <img src="ios/screenshots/tradeoff-light.png" width="240" alt="Card comparing transit, ride and a mix of both"> | <img src="ios/screenshots/detail-light.png" width="240" alt="Route on a map with service alerts below"> |
@@ -65,11 +78,22 @@ Pick an iPhone simulator in Xcode and press the play button.
 
 ## Impact
 
-* **Put a whole trip decision on one screen**, returning 13 route options for a real New York trip (Shepard Hall to 270 Park Avenue), by combining Apple Maps walking and driving directions with live public transit data.
-* **Opened the app to people who find map apps confusing**, covering 2 languages and Bangla typed in English letters, by building a chat that answers trip questions and follow ups.
-* **Kept the running cost of data at $0 in API fees**, with no paid map, transit or AI service, by using Apple MapKit, Transitous and the public MTA feeds and by writing the chat logic myself.
-* **Made changes safe to ship**, with 91 automated tests (70 app logic, 6 full screen walkthroughs and 15 server), by testing the fare math, route sorting, chat understanding and server data handling.
-* **Showed the climate cost of every choice**, with a CO2 number for walking, driving, bus and train trips, by applying published EPA and Union of Concerned Scientists figures and explaining the math inside the app.
+Each line follows the XYZ method: what I did, how it is measured and how I did it.
+
+### 🧭 13 ways to make one trip, on one screen
+**Replaced app hopping with a single comparison**, returning **13 route options** for a real New York trip (Shepard Hall to 270 Park Avenue), by merging Apple Maps directions with live public transit data.
+
+### 🗣️ A trip planner you can talk to, in 2 languages
+**Opened trip planning to people who struggle with map apps**, answering in **English and Bangla** (even Bangla typed in English letters), by building my own chat engine that understands trips and follow up questions.
+
+### 💸 $0 in API fees
+**Built the whole thing with no paid map, transit or AI service**, keeping data costs at **$0**, by using Apple MapKit, Transitous and public MTA feeds and writing the chat logic myself.
+
+### ✅ 91 automated tests
+**Made changes safe to ship**, with **91 tests** (70 app logic, 6 full screen walkthroughs and 15 server), by testing fare math, route sorting, chat understanding and server data handling.
+
+### 🌱 Climate cost you can see
+**Put a CO2 number on walking, driving, bus and train trips**, backed by **published EPA and Union of Concerned Scientists figures**, by building the math into every route and explaining it in the app.
 
 This is a new project, so these numbers describe what the app does and how it was tested. They are not user counts.
 
