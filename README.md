@@ -63,7 +63,7 @@ Pick an iPhone simulator in Xcode and press the play button.
 * Transit fares and live service alerts cover New York City.
 * The app asks for your location only while you are using it. Your start and end points go to the transit service to find routes.
 
-## Impact (XYZ: did X, measured by Y, by doing Z)
+## Impact
 
 * **Put a whole trip decision on one screen**, returning 13 route options for a real New York trip (Shepard Hall to 270 Park Avenue), by combining Apple Maps walking and driving directions with live public transit data.
 * **Opened the app to people who find map apps confusing**, covering 2 languages and Bangla typed in English letters, by building a chat that answers trip questions and follow ups.
