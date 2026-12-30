@@ -2,24 +2,36 @@
 
 ## What is this
 
-Waymark is an iPhone app that helps you decide how to get somewhere. You type where you want to go and it puts public transit, ride share and walking next to each other. For each choice you see how long it takes, what it costs and how much CO2 it puts out.
+Waymark is an iPhone app with a **built in chat interface** that helps you decide how to get somewhere. Ask it in **English or Bangla**, or type where you want to go, and it puts public transit, ride share and walking next to each other. For each choice you see how long it takes, what it costs and how much CO2 it puts out.
 
 I built it because choosing a trip usually means jumping between a maps app, Uber, Lyft and the train status page. I wanted one screen that answers "which way should I go right now?"
 
 On your phone the app shows the name **Legwise**.
 
+### 💬 The chat interface
+
+Say "I want to go to Times Square" and it answers right in the conversation.
+
+* **Walking first** when it is close enough, then **public transit**, then **ride share**
+* **Step by step** directions with fares, times and CO2
+* **Follow up questions** like "how much?" or "what's the fastest?"
+* **English, Bangla** and Bangla typed in English letters. Start in Bangla and it stays in Bangla
+* **Quick reply buttons** and a jump to the route details
+
+**How I built it:** a SwiftUI chat screen on top of my own rule based engine in Swift. No outside AI service and no API key.
+
 ### What it can do
 
-* 🚇 **Compare everything at once.** Subway, bus, train, walking, ride share and mixes of ride plus transit, side by side.
-* ⚖️ **Get the trade off in plain words**, like "Ride saves 25 min for about $15 more."
-* 💬 **Just ask it.** Chat in English, Bangla or Bangla typed in English letters, then keep asking follow up questions.
-* 🟢 **Know what is live.** Departures are marked live or scheduled, and you can check the next one if you miss yours.
-* ♿ **Avoid surprises.** Service alerts and broken elevators show up before you leave.
-* 🎟️ **Track your free rides.** A counter shows how close you are to the weekly OMNY fare cap.
-* 🌱 **See your CO2** for your trips, with the math explained inside the app.
-* 🔀 **Sort your way** by time, price, CO2, fewest transfers or least walking.
-* ⭐ **Skip the typing.** Search suggestions as you type, plus saved Home and Work.
-* 🚕 **Book in one tap** by jumping straight into Uber or Lyft.
+* 🚇 **Compare everything at once.** Subway, bus, train, walking, ride share and mixes of ride plus transit, side by side. `MapKit plus Transitous`
+* ⚖️ **Get the trade off in plain words**, like "Ride saves 25 min for about $15 more." `custom Swift logic`
+* 💬 **Just ask it.** Chat in English, Bangla or Bangla typed in English letters, then keep asking follow up questions. `own chat engine`
+* 🟢 **Know what is live.** Departures are marked live or scheduled, and you can check the next one if you miss yours. `live transit data`
+* ♿ **Avoid surprises.** Service alerts and broken elevators show up before you leave. `MTA public feeds`
+* 🎟️ **Track your free rides.** A counter shows how close you are to the weekly OMNY fare cap. `SwiftData storage`
+* 🌱 **See your CO2** for your trips, with the math explained inside the app. `EPA emission factors`
+* 🔀 **Sort your way** by time, price, CO2, fewest transfers or least walking. `Swift built in sort`
+* ⭐ **Skip the typing.** Search suggestions as you type, plus saved Home and Work. `MapKit search, SwiftData`
+* 🚕 **Book in one tap** by jumping straight into Uber or Lyft. `app deep links`
 
 | Every option side by side | The trade off in one sentence | One trip, step by step |
 | --- | --- | --- |
@@ -108,6 +120,12 @@ This is a new project, so these numbers describe what the app does and how it wa
 * MapKit for maps, place search and walking and driving directions
 * Core Location for your current position
 * XcodeGen to create the Xcode project from one small file
+
+**Chat interface**
+
+* SwiftUI chat screen with quick reply buttons
+* My own rule based engine in Swift that reads English, Bangla and romanized Bangla
+* MapKit search to turn the place you name into a real location
 
 **Server**
 
