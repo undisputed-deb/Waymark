@@ -1,0 +1,8 @@
+included: [Legwise, LegwiseTests, LegwiseUITests]
+disabled_rules:
+  - trailing_comma # swiftformat adds them
+opt_in_rules:
+  - force_unwrapping
+identifier_name:
+  excluded: [id, to, kg, x, y]
+line_length: 130

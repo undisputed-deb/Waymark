@@ -1,0 +1,33 @@
+{
+  "from": { "name": "START", "lat": 42.3601, "lon": -71.0589 },
+  "to": { "name": "END", "lat": 42.3736, "lon": -71.1097 },
+  "direct": [
+    {
+      "duration": 600, "startTime": "2026-01-15T14:00:00Z", "endTime": "2026-01-15T14:10:00Z", "transfers": 0,
+      "legs": [{
+        "mode": "RENTAL", "rental": { "systemName": "Test Scooters", "formFactor": "SCOOTER_STANDING" },
+        "from": { "name": "START", "lat": 42.3601, "lon": -71.0589 },
+        "to": { "name": "END", "lat": 42.3736, "lon": -71.1097 },
+        "startTime": "2026-01-15T14:00:00Z", "endTime": "2026-01-15T14:10:00Z",
+        "scheduledStartTime": "2026-01-15T14:00:00Z", "scheduledEndTime": "2026-01-15T14:10:00Z",
+        "realTime": false, "scheduled": true, "duration": 600, "distance": 4400,
+        "legGeometry": { "points": "", "precision": 6, "length": 0 }
+      }]
+    }
+  ],
+  "itineraries": [
+    {
+      "duration": 900, "startTime": "2026-01-15T09:00:00-05:00", "endTime": "2026-01-15T09:15:00-05:00", "transfers": 0,
+      "legs": [{
+        "mode": "SUBWAY", "displayName": "Red", "routeColor": "DA291C", "routeTextColor": "FFFFFF",
+        "agencyName": "Test Agency", "headsign": "Alewife", "realTime": true, "scheduled": true, "duration": 900,
+        "from": { "name": "A", "stopId": "t_a", "lat": 0, "lon": 0, "departure": "2026-01-15T14:00:00Z", "scheduledDeparture": "2026-01-15T13:59:00Z", "track": "2" },
+        "to": { "name": "C", "stopId": "t_c", "lat": 0, "lon": 0.02, "arrival": "2026-01-15T14:15:00Z" },
+        "intermediateStops": [{ "name": "B", "lat": 0, "lon": 0.01 }],
+        "startTime": "2026-01-15T14:00:00Z", "endTime": "2026-01-15T14:15:00Z",
+        "scheduledStartTime": "2026-01-15T13:59:00Z", "scheduledEndTime": "2026-01-15T14:14:00Z",
+        "legGeometry": { "points": "??_c`|@_c`|@", "precision": 6, "length": 2 }
+      }]
+    }
+  ]
+}

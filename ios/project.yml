@@ -1,0 +1,60 @@
+name: Legwise
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+configFiles:
+  Debug: Config/App.xcconfig
+  Release: Config/App.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Legwise:
+    type: application
+    platform: iOS
+    sources: [Legwise]
+    info:
+      path: Legwise/Info.plist
+      properties:
+        CFBundleDisplayName: Legwise
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSLocationWhenInUseUsageDescription: Legwise uses your location as the start of your trip, and sends it to a trip planning service to find routes.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        LegwiseBackendURL: $(BACKEND_BASE_URL)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.legwise
+  LegwiseTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [LegwiseTests]
+    dependencies:
+      - target: Legwise
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  LegwiseUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [LegwiseUITests]
+    dependencies:
+      - target: Legwise
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Legwise:
+    build:
+      targets:
+        Legwise: all
+    test:
+      targets: [LegwiseTests, LegwiseUITests]

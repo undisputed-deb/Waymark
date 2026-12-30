@@ -1,0 +1,4 @@
+// "//" starts a comment in xcconfig, so the empty $() keeps the URL whole.
+BACKEND_BASE_URL = http:/$()/127.0.0.1:8787
+// Put a personal override in Secrets.xcconfig (ignored by git).
+#include? "Secrets.xcconfig"

@@ -1,0 +1,3 @@
+# Copy to .dev.vars (gitignored). Transitous requires a way to reach you:
+# an email address or a website URL. /plan stays off until this is set.
+CONTACT=replace-me

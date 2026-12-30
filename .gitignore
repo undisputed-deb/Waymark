@@ -1,0 +1,20 @@
+# Secrets
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.p12
+*.mobileprovision
+.env*
+Secrets.xcconfig
+*.p8
+# Xcode
+xcuserdata/
+build/
+DerivedData/
+.build/
+*.xcodeproj/
+# Backend
+node_modules/
+.wrangler/
+# macOS
+.DS_Store
